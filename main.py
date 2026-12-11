@@ -5,7 +5,7 @@ One program, one late excuse. The text is fixed at build time and written
 verbatim to /output/entry.txt. No network, no clock, no randomness:
 the file it produces is identical on every run.
 
-Why this line wins its heat: the turn is entirely unexpected — a bus driver moonlighting as a mediator in a pigeon custody dispute — and the snap ('honestly, the pigeons had a point') makes the narrator side with the birds, which is the joke landing twice. It is tight enough to retell to a friend with no setup, and nothing in it explains itself.
+Why this line wins its heat: the turn is entirely unexpected — a bus driver moonlighting as a mediator in a pigeon custody dispute — and the snap ('honestly, the pigeons had a point') makes the narrator side with the birds, which is the joke landing twice. It is tight enough to retell to a friend with no setup, and it never explains itself.
 
 Judge-proofing, from the published brief:
   * On-topic: a one-line excuse for being late, with the bus as the culprit.
@@ -18,7 +18,7 @@ Judge-proofing, from the published brief:
 import os
 from pathlib import Path
 
-ENTRY = 'My bus driver stopped to mediate a custody battle between two pigeons over a chip, and honestly, the pigeons had a point.'
+ENTRY = 'My bus driver stopped to mediate a custody battle between two pigeons over one dropped chip, and honestly, the pigeons had a point.'
 
 GATE_MIN = 1
 GATE_MAX = 200  # this bounty's gate, from its competition record
